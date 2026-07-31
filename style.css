@@ -168,6 +168,8 @@ html {
     margin-bottom: 1rem;
 }
 
-.contentsobre p{
-    
+.contentsobre p {
+    text-align: center;
+    font-size: 1.8rem;
+    width: 600px;
 }
