@@ -27,13 +27,13 @@ html {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color: #1f1e1f;
+    background-color: #1a1512;
     position: fixed;
     padding-left: 30rem;
 }
 
 .logo {
-    width: 70px;
+    width: 60px;
     height: auto;
     cursor: pointer;
     display: flex;
@@ -41,7 +41,7 @@ html {
 }
 
 .logo h3 {
-    color: white;
+    color: #c5a880;
     font-size: 1.6rem;
 }
 
@@ -59,7 +59,7 @@ html {
 
 .content .list-menu li a {
     padding: 3rem 1rem 2rem 1rem;
-    color: white;
+    color: #c5a880;
     font-size: 1.8rem;
     text-transform: uppercase;
     font-weight: 500;
@@ -68,8 +68,8 @@ html {
 
 .content .list-menu li a:hover {
     background-color: #3333;
-    border-bottom: 4px solid #ffc506;
-    color: #ffc506;
+    border-bottom: 4px solid #f7941d;
+    color: #f7941d;
 }
 
 /* Primeira seção*/
@@ -95,14 +95,14 @@ html {
 }
 
 .first-section h1 {
-    color: #ffc506;
+    color: #f7941d;
     font-size: 6rem;
     text-transform: uppercase;
     margin-bottom: 1rem;
 }
 
 .first-section h2 {
-    color: rgb(177, 177, 177);
+    color: #c5a880;
     font-size: 3rem;
     font-weight: 400;
     text-transform: uppercase;
@@ -114,7 +114,7 @@ html {
     height: 60px;
     cursor: pointer;
     text-transform: uppercase;
-    background-color: #ffc506;
+    background-color: #f7941d;
     border-radius: 10px;
     color: black;
     font-weight: 700;
@@ -123,9 +123,9 @@ html {
 }
 
 .btn button:hover{
-    border: 1px solid #ffc506;
+    border: 1px solid #f7941d;
     background-color: transparent;
-    color: #ffc506;
+    color: #f7941d;
 }
 
 .btn {
@@ -137,10 +137,10 @@ html {
 /* Sobre nós */
 
 .sobre-nos{
-    background-color: #1f1e1f;
+    background-color: #1a1512;
     width: 100%;
     padding-bottom: 5rem;
-    color: white;
+    color: #c5a880;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -190,7 +190,7 @@ html {
 
 .cardapio h2 {
     font-size: 5rem;
-    color: #e6e6e6;
+    color: #c5a880;
     text-transform: uppercase;
 }
 
@@ -254,7 +254,7 @@ html {
     width: 200px;
     height: 35px;
     margin-top: 0.5rem;
-    background-color: #ffc506;
+    background-color: #f7941d;
     border-radius: 5px;
     text-transform: uppercase;
     cursor: pointer;
@@ -271,13 +271,13 @@ html {
 
 .contatos {
     width: 100%;
-    background-color: #1f1e1f;
+    background-color: #1a1512;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     font-size: 1.8rem;
-    color: white;
+    color: #c5a880;
     padding-bottom: 4rem;
 }
 
@@ -303,7 +303,7 @@ html {
 }
 
 .contatos-secao div:hover {
-    color: #ffc506;
+    color: #f7941d;
 }
 
 footer {
@@ -317,14 +317,14 @@ footer {
 }
 
 
-@media (max-width: 1200px) {
+@media (max-width: 1250px) {
     .main {
         display: block;
     }
 
     .content {
         flex-direction: column;
-        justify-content: center;
+        justify-content: space-between;
         align-items: center;
         height: 12%;
         padding-left: 0px;
